@@ -1,0 +1,54 @@
+<head>
+<style>
+ #div1 {
+ position: relative;
+ height: 150px;
+ width: 150px;
+ margin-left: 60px;
+ border: 1px solid red;
+ perspective: 100px;
+ perspective-origin: left; 
+ }
+ #div2, #div4, #div6 {
+ padding: 50px;
+ position: absolute;
+ border: 1px solid red;
+ background-color: blue;
+ background: rgba(100,100,100,0.5);
+ transform-style: preserve-3d;
+ transform: rotateX(45deg);
+ }
+ #div3 {
+ position: relative;
+ height: 150px;
+ width: 150px;
+ margin-left: 60px;
+ border: 1px solid red;
+ perspective: 100px;
+ perspective-origin: bottom right;
+ }
+ #div5 {
+ position: relative;
+ height: 150px;
+ width: 150px;
+ margin-left: 60px;
+ border: 1px solid red;
+ perspective: 100px;
+ perspective-origin: -90%; 
+ }
+</style>
+</head>
+<body>
+<h2>perspective-origin: left:</h2>
+<div id="div1">Abe
+ <div id="div2">Abe</div>
+</div>
+<h2>perspective-origin: bottom right:</h2>
+<div id="div3">Abe
+ <div id="div4">Abe</div>
+</div>
+<h2>perspective-origin: -90%:</h2>
+<div id="div5">Abe
+ <div id="div6">Abe</div>
+</div>
+</body>
